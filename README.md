@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/news-image-20261129/pha-111/the-world-in-one-page-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/pha-111/the-world-in-one-page-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-A newspaper front page drawn entirely in code — Python standard library only — summing up Sunday 29 November 2026: Spain turns right as the conservatives win and Sanchez concedes after eight years, Houthis hit Jeddah port while Pakistan sends troops to Saudi Arabia, a report says Iran used Starlink to attack US forces, the biggest US bank failure since 2024, Russia's claim of 1,246 drones downed in one night, Netanyahu's offer of a rotating premiership, a magnitude 6.2 quake in Kamchatka, the death of Beach Boys co-founder Mike Love, and the day's market close. The program renders the page deterministically to a single PNG.
+A program that draws a newspaper front page summing up the world news of Sunday 29 November 2026 in one 1024x1024 image. The headline is Spain's general election: the conservative People's Party won, Pedro Sanchez conceded defeat after eight years, and the PP and far-right Vox won a combined majority. Eight further stories, a briefs column and the Friday market close complete the page. Everything is drawn from scratch with the Python standard library only: a hand-written 5x7 bitmap font, a small canvas, and a from-scratch PNG encoder, so every run writes identical bytes.
 
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=out python3 main.py
+MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
 ---
